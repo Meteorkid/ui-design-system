@@ -2,6 +2,8 @@
 
 Comprehensive UI/UX design intelligence skill for Claude Code, Codex, Gemini CLI, and other AI coding agents. 1421 lines covering 21 sections of actionable design guidance, from aesthetic anchoring to automated audit pipelines.
 
+> Downloads · docs · updates: <https://www.imagentx.top/en/products/ui-design-system>
+
 ## What's Inside
 
 | Section | Content | Scale |
