@@ -146,6 +146,17 @@ ui-design-system/
 └── LICENSE.txt    # MIT
 ```
 
+## Licensing & Official Service（授权说明）
+
+This repository is a documentation / resource package with no executable entry point, so it contains **no activation check and no usage lock** — and none will be added to gate the content here.
+
+- **Open source (MIT):** All source and resources in this repository are released under the MIT License (see [`LICENSE.txt`](LICENSE.txt)). You may use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this content under the MIT terms, keeping the copyright and permission notices. **Using the repository content on your own is not restricted by any activation code, trial, or payment.**
+- **What may be charged:** The official curated package / templates, official hosting, and support services offered through the official site may be charged for. That fee covers the curation, packaging, hosting, updates, and support — not the MIT-licensed content itself, which remains open as above.
+- **Suggested price:** ¥6.9 for the official curated package / authorization — **pending confirmation（建议价 ¥6.9，待确认）**; the final price, if any, is whatever the official product page states at purchase time.
+- **Activation & trial (official service only):** Activation codes are issued and verified by the unified authorization system on the official site (<https://www.imagentx.top/en/products/ui-design-system>), under `productId = 'ui-design-system'`. The **7-day trial applies to the official hosted / curated service** tied to that authorization; it does not limit, expire, or otherwise affect your own use of this repository's MIT-licensed content.
+
+简单说：仓库内容 MIT 开放、自行使用不受激活限制；收费的是官网的官方整理包/模板授权、托管与支持（建议价 ¥6.9，待确认），激活码由官网统一授权系统管理（`productId='ui-design-system'`），7 天试用只针对官方托管/整理服务。
+
 ## License
 
-MIT.
+MIT. See [`LICENSE.txt`](LICENSE.txt).
